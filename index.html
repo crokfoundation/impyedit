@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>i❤️PY - Python Editor</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.15/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.15/theme/dracula.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="dropdown">
+            <button id="file-menu-button" class="dropdown-button">파일</button>
+            <div id="dropdown-content" class="dropdown-content">
+                <button id="btn-new">새 파일</button>
+                <button id="btn-open">불러오기 (.impy)</button>
+                <button id="btn-save">저장 (.impy)</button>
+            </div>
+        </div>
+        <button class="dropdown-button" style="margin-left: 10px; background-color: #333;">초보자용 가이드</button>
+    </nav>
+
+    <textarea id="code-editor">
+# i❤️PY 에디터에 오신 것을 환영합니다!
+# 이곳에 파이썬 코드를 작성하세요.
+</textarea>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.15/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.15/mode/python/python.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
